@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets & credentials
+kaggle.json
+.env
+.env.*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
